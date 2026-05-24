@@ -1,0 +1,115 @@
+.products {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 20px;
+    padding-top: 50px;
+    flex-direction: column;
+   
+
+    .info-container {
+    display: flex;
+    margin-bottom: 10px;
+    margin-left: 15px;
+    margin-top: 70%;
+    width: 90%;
+    height: 10%;
+    padding: 30px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    gap: 28px;
+    background-color: white;
+    border-radius: 10px;
+    }
+
+    .product1 {
+        background-image: url(../assets/product-images/The\ Cannon\ Shot.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+    }
+
+    .product2 {
+        background-image: url(../assets/product-images/Ocean.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+    }
+
+    .product3 {
+        background-image: url(../assets/product-images/The\ River\ Severn\ at\ Shrewsbury.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+    }
+
+    .product4 {
+        background-image: url(../assets/product-images/Wooded\ landscape.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+    }
+
+    .product5 {
+        background-image: url(../assets/product-images/birds.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+    }
+
+    .product6 {
+        background-image: url(../assets/product-images/The\ Little\ Pond.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+    }
+} 
+
+.buttons-shop-page {
+    margin-top: 25px;
+    margin-bottom: 60px;
+    button {
+        border: black solid 2px;
+        background-color: red;
+        color: white;
+    }
+}
+
+.cart-container,
+.wishlist-container {
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #333;
+  background-color: #f9f9f9;
+  width: 250px;
+  text-align: center;
+}
+
+
+@media (min-width:600px) {
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        width: 70%;
+        flex-direction: row;    
+        align-self: center;
+        justify-self: center;
+        gap: 40px;
+
+    }
+
+    
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palette Works</title>  
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/general.css">
+    <link rel="stylesheet" href="./css/shop.css">
+    <script type="module" src="./JS/shopping-cart.js"></script>
+    <script type="module" src="./JS/wishlist.js"></script>
+</head>
+<body>
+    <img src="./assets/logo/Logo.png" alt="logo png" width="100px" height="100px">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="./shop.html">Shop</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>    
+        </nav>
+    </header>
+    <main>
+        
+        <section class="cart-container">
+            <h2>Your Cart</h2>
+            <ul id="cart"></ul>
+        </section>
+
+        <section class="wishlist-container">
+            <h2>Your Wishlist</h2>
+            <ul id="wishlist"></ul>
+        </section>
+
+        
+
+        <div class="products">
+            <article class="product1">
+                
+                <img src="" alt="">
+                <a href="./product-The-Cannon-Shot.html">
+                    <div class="info-container">
+                    <h2>The Cannon Shot</h2>   
+                    </div>
+                </a>
+                
+                <div class="buttons-shop-page">
+                    <button onclick="addToCart('painting1', 100)">Add To Cart</button>
+                    <button onclick="addToWishlist('painting1', 100)">Add To Wishlist</button>
+                    </div>
+            </article>
+
+            <article class="product2">
+                
+                <img src="" alt="">
+                <a href="./product-Ocean.html">
+                    <div class="info-container">
+                    <h2>Ocean</h2>   
+                    </div>
+                </a>
+                
+                <div class="buttons-shop-page">
+                    <button onclick="addToCart('painting2', 200)">Add To Cart</button>
+                    <button onclick="addToWishlist('painting2', 200)">Add To Wishlist</button>
+                    </div>
+            </article>
+            
+           <article class="product3">
+                
+                <img src="" alt="">
+                <a href="./product-The-River-Severn-at-Shrewsbury.html">
+                    <div class="info-container">
+                    <h2>The River Severn at Shrewsbury</h2>   
+                    </div>
+                </a>
+                
+                <div class="buttons-shop-page">
+                    <button onclick="addToCart('painting3', 300)">Add To Cart</button>
+                    <button onclick="addToWishlist('painting3', 300)">Add To Wishlist</button>
+                    </div>
+            </article>
+            
+            <article class="product4">
+                
+                <img src="" alt="">
+                <a href="./product-Wooded-Landscape.html">
+                    <div class="info-container">
+                    <h2>Wooded Landscape</h2>   
+                    </div>
+                </a>
+                
+                <div class="buttons-shop-page">
+                    <button onclick="addToCart('painting4', 400)">Add To Cart</button>
+                    <button onclick="addToWishlist('painting4', 400)">Add To Wishlist</button>
+                    </div>
+            </article>
+            
+
+            <article class="product5">
+                
+                <img src="" alt="">
+                <a href="./product-Birds.html">
+                    <div class="info-container">
+                    <h2>Birds</h2>   
+                    </div>
+                </a>
+                
+                <div class="buttons-shop-page">
+                    <button onclick="addToCart('painting5', 500)">Add To Cart</button>
+                    <button onclick="addToWishlist('painting5', 500)">Add To Wishlist</button>
+                    </div>
+            </article>
+
+             <article class="product6">
+                
+                <img src="" alt="">
+                <a href="./product-The-Little-Pond.html">
+                    <div class="info-container">
+                    <h2>The Little Pond</h2>   
+                    </div>
+                </a>
+                
+                <div class="buttons-shop-page">
+                    <button onclick="addToCart('painting6', 600)">Add To Cart</button>
+                    <button onclick="addToWishlist('painting6', 600)">Add To Wishlist</button>
+                    </div>
+            </article>
+            
+        </div>  
+
+        <div class="personal-info-card">
+            <h2></h2>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

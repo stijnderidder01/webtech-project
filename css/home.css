@@ -1,0 +1,102 @@
+.products {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 20px;
+    padding-top: 50px;
+    flex-direction: column;
+   
+
+    .info-container {
+    display: flex;
+    margin-bottom: 10px;
+    margin-left: 15px;
+    margin-top: 70%;
+    width: 90%;
+    height: 10%;
+    padding: 30px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    gap: 28px;
+    background-color: white;
+    border-radius: 10px;
+    }
+
+    .product1 {
+        background-image: url(../assets/product-images/The\ Cannon\ Shot.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+        margin-bottom: 40px;
+    }
+
+    .product2 {
+        background-image: url(../assets/product-images/Ocean.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+        margin-bottom: 40px;
+    }
+
+    .product3 {
+        background-image: url(../assets/product-images/The\ River\ Severn\ at\ Shrewsbury.avif);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 300px;
+        margin-bottom: 40px;
+    }
+} 
+
+.bestseller {
+    margin-top: 50px;
+    display: flex;
+    justify-self: center;
+    font-size: large;
+    font-weight: bold;
+}
+
+.personal-info-card {
+    margin-top:40px;
+    width: 300px;
+    height: 185px;
+    border: 2px black solid;
+    display: flex;
+    align-self: center;
+    justify-self: center;
+    background-color: white;
+    color: black;
+    text-align: center;
+    p {
+        margin-top: 80px;
+    }
+    .personal-photo {
+        width: 85px;
+        height: 85px;
+        border: 2px black solid;
+        border-radius: 50%;
+        position: absolute;
+        
+        margin-left: 105px;
+        transform: translateY(-100px);
+
+    }
+}
+
+@media (min-width:600px) {
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        width: 70%;
+        flex-direction: row;    
+        align-self: center;
+        justify-self: center;
+        gap: 40px;
+    }
+}

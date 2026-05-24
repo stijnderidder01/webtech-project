@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palette Works</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/general.css">
+
+    <script type="module" src="./JS/script.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin=""></script>
+    <link rel="stylesheet" href="./css/contact.css">
+
+</head>
+<body>
+    <img src="./assets/logo/Logo.png" alt="logo png" width="100px" height="100px">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="./shop.html">Shop</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>    
+        </nav>
+    </header>
+    <main>
+
+
+    <section class="contact-form">
+
+      <div id="map"></div>
+      <h1>Contact</h1>
+
+      <form action="#" method="post">
+
+        <select name="contact" id="contact">
+          <option value="stijn de ridder">Stijn De Ridder</option>
+          <option value="tim de ridder">Tim De Ridder</option>
+
+        </select>
+
+        <input
+          type="text" name="name" placeholder="Name" required/>
+        <input type="email" name="email" placeholder="E-mail" required/>
+        <textarea
+          name="message"
+          placeholder="Message"
+          required
+        ></textarea>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

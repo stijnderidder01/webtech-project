@@ -1,0 +1,26 @@
+#map {
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+#map {
+    border: 2px black solid;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-self: center;
+}
+
+@media (min-width:600px) {
+    #map {
+    border: 2px black solid;
+    width: 600px;
+    height: 300px;
+    display: flex;
+    justify-self: center;
+}
+
+}
